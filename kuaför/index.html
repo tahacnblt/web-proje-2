@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>L'AURA Hair & Beauty Studio | Lüks Kadın Kuaförü & WhatsApp Randevu</title>
+  
+  <!-- SEO Meta Etiketleri -->
+  <meta name="description" content="L'AURA Kadın Kuaförü & Saç Tasarım Stüdyosu. Sombre, ombre, keratin botoks, gelin başı, porselen makyaj ve kişiye özel lüks saç bakımı. WhatsApp ile hemen randevu alın." />
+  <meta name="keywords" content="kadın kuaförü, lüks kuaför, saç tasarımı, ombre, sombre, keratin bakım, saç botoksu, gelin saçı, porselen makyaj, kuaför whatsapp randevu" />
+  <meta name="theme-color" content="#fff0f5" />
+  
+  <!-- Mobil Web Uygulaması Desteği -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+  <!-- Google Fonts (Playfair Display & Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS Dosyaları -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Schema.org Yapılandırılmış Veri (Google SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "L'AURA Hair & Beauty Studio",
+    "image": "https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1200&q=80",
+    "telephone": "+905551234567",
+    "priceRange": "₺₺₺",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bağdat Caddesi No: 284/A",
+      "addressLocality": "Kadıköy",
+      "addressRegion": "İstanbul",
+      "postalCode": "34728",
+      "addressCountry": "TR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "19:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Sunday"],
+        "opens": "10:30",
+        "closes": "18:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- 1. Üst Bilgi Çubuğu (Top Bar) -->
+  <div class="topbar">
+    <div class="container topbar-content">
+      <div class="topbar-left">
+        <div class="topbar-item">
+          <span class="status-indicator" id="status-indicator"></span>
+          <span id="live-status-text">Şu An Açığız (Kapanış: 19:30)</span>
+        </div>
+        <div class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>Bağdat Caddesi No: 284/A, Kadıköy, İstanbul</span>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <a href="tel:05551234567">0 (555) 123 45 67</a>
+        </div>
+        <div class="topbar-item">
+          <a href="https://instagram.com/laurahairbeauty" target="_blank" rel="noopener noreferrer" style="display:flex; align-items:center; gap:4px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>@laurahairbeauty</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Ana Navigasyon (Navbar) -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <a href="#" class="brand-logo">
+        <span class="brand-title">L'AURA<span>.</span></span>
+        <span class="brand-sub">HAIR & BEAUTY STUDIO</span>
+      </a>
+
+      <!-- Masaüstü & Mobil Menü -->
+      <div class="nav-backdrop" id="nav-backdrop"></div>
+      <div class="nav-menu-wrapper" id="nav-menu-wrapper">
+        <ul class="nav-links">
+          <li><a href="#hakkimizda" class="nav-link">Neden Biz?</a></li>
+          <li><a href="#hizmetler" class="nav-link">Hizmetlerimiz</a></li>
+          <li><a href="#degisim" class="nav-link">Değişimler</a></li>
+          <li><a href="#ekip" class="nav-link">Stilistler</a></li>
+          <li><a href="#galeri" class="nav-link">Galeri</a></li>
+          <li><a href="#yorumlar" class="nav-link">Müşteri Yorumları</a></li>
+          <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+        </ul>
+      </div>
+
+      <!-- Masaüstü Hızlı Randevu Butonu -->
+      <div class="nav-actions">
+        <a href="#randevu" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/>
+          </svg>
+          Hızlı Randevu
+        </a>
+      </div>
+
+      <!-- Mobil Menü Aç/Kapat Butonu -->
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Menüyü Aç">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 3. Hero Bölümü (Göz Alıcı & Gösterişli Karşılama) -->
+  <section class="hero">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="section-badge">
+          🌸 2026 Trend Kadın Kuaförü & Saç Tasarım Stüdyosu
+        </div>
+        <h1 class="hero-title">
+          Güzelliğinizi <em>Sanata</em><br />
+          <span class="text-gradient-pink">Dönüştürüyoruz.</span>
+        </h1>
+        <p class="hero-description">
+          Kişiye özel saç mimarisi, yıpratmayan lüks renklendirme (Sombre, Ombre, Brushlight) ve moleküler bakım ritüelleriyle stilinizi zirveye taşıyın.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#randevu" class="btn btn-whatsapp btn-lg">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/>
+            </svg>
+            WhatsApp ile Randevu Al
+          </a>
+          <a href="#hizmetler" class="btn btn-outline btn-lg">
+            Hizmetleri İncele
+          </a>
+        </div>
+
+        <div class="hero-features">
+          <div class="hero-feat-item">
+            <span class="hero-feat-num">12+</span>
+            <span class="hero-feat-text">Yıllık Salon Deneyimi</span>
+          </div>
+          <div class="hero-feat-item">
+            <span class="hero-feat-num">18.500+</span>
+            <span class="hero-feat-text">Mutlu Kadın Müşteri</span>
+          </div>
+          <div class="hero-feat-item">
+            <span class="hero-feat-num">%99.8</span>
+            <span class="hero-feat-text">Müşteri Memnuniyeti</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Görsel Kartı ve Yüzen Rozetler -->
+      <div class="hero-visual">
+        <div class="hero-card-wrapper">
+          <div class="hero-card">
+            <img src="images/hero.jpg" alt="Lüks Kadın Kuaförü Saç Tasarımı" class="hero-img" />
+          </div>
+
+          <!-- Yüzen Rozet 1 (Sağ Üst) -->
+          <div class="hero-badge-float top-right">
+            <div class="float-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <div class="float-info">
+              <span class="float-title">4.9 / 5.0 Google Puanı</span>
+              <span class="float-subtitle">850+ Gerçek Müşteri Yorumu</span>
+            </div>
+          </div>
+
+          <!-- Yüzen Rozet 2 (Sol Alt) -->
+          <div class="hero-badge-float bottom-left">
+            <div class="float-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <div class="float-info">
+              <span class="float-title">Kérastase & Olaplex</span>
+              <span class="float-subtitle">%100 Orijinal Premium Ürünler</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Öne Çıkan Ayrıcalıklar Çubuğu -->
+  <section class="highlights-bar" id="hakkimizda">
+    <div class="container">
+      <div class="highlights-grid">
+        <div class="highlight-item">
+          <div class="highlight-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 8v8M8 12h8"></path>
+            </svg>
+          </div>
+          <div class="highlight-text">
+            <h4>Kişiye Özel Konsültasyon</h4>
+            <p>Ten renginize ve yüz hatlarınıza özel saç analizi.</p>
+          </div>
+        </div>
+
+        <div class="highlight-item">
+          <div class="highlight-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <div class="highlight-text">
+            <h4>Sıfır Yıpranma Garantisi</h4>
+            <p>Moleküler bağ koruyucu Olaplex ile güvenli açma.</p>
+          </div>
+        </div>
+
+        <div class="highlight-item">
+          <div class="highlight-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+              <line x1="6" y1="1" x2="6" y2="4"></line>
+              <line x1="10" y1="1" x2="10" y2="4"></line>
+              <line x1="14" y1="1" x2="14" y2="4"></line>
+            </svg>
+          </div>
+          <div class="highlight-text">
+            <h4>VIP Lounge & Kahve Barı</h4>
+            <p>Özel ikramlar ve dinlendirici konsept ortam.</p>
+          </div>
+        </div>
+
+        <div class="highlight-item">
+          <div class="highlight-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+          </div>
+          <div class="highlight-text">
+            <h4>Kolay WhatsApp Randevu</h4>
+            <p>Saniyeler içinde mesajla zahmetsiz randevu teyidi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Özel Hizmetler & Fiyat Kataloğu -->
+  <section class="services-section" id="hizmetler">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Uzmanlık Alanlarımız</span>
+        <h2 class="section-title">Lüks Saç & Güzellik Menüsü</h2>
+        <p class="section-subtitle">
+          İmza saç tasarımlarımızdan derinlemesine onarıcı spa ritüellerine kadar salonumuzun sunduğu tüm ayrıcalıklar.
+        </p>
+      </div>
+
+      <!-- Kategori Filtreleri -->
+      <div class="services-filter">
+        <button class="filter-btn active" data-category="all">Tüm Hizmetler</button>
+        <button class="filter-btn" data-category="renk">Renklendirme & Ombre</button>
+        <button class="filter-btn" data-category="kesim">Kesim & Şekillendirme</button>
+        <button class="filter-btn" data-category="bakim">Bakım & Keratin Botoks</button>
+        <button class="filter-btn" data-category="gelin">Gelin & Make-Up</button>
+        <button class="filter-btn" data-category="tirnak">Nail Art & Tırnak</button>
+      </div>
+
+      <!-- Hizmetler Izgarası (Dinamik JS ile doldurulur) -->
+      <div class="services-grid" id="services-grid">
+        <!-- JS bu alanı render eder -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. İnteraktif Öncesi / Sonrası Değişim Sürgüsü (Before / After Transformation) -->
+  <section class="transformation-section" id="degisim">
+    <div class="container ba-container">
+      <div class="ba-info">
+        <span class="section-badge">Gözle Görülür Dönüşüm</span>
+        <h3>Kusursuz Sarı Geçişleri & İpeksi Parlaklık</h3>
+        <p>
+          Yıpranmış, matlaşmış ve rengi solmuş saçları, tescilli renklendirme tekniklerimiz ve yoğun keratin botoks bakımıyla dönüştürüyoruz.
+        </p>
+        <ul class="ba-features-list">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Kişiye özel tonlama (Bebek Sarısı / Şampanya Sombre)</span>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Olaplex No.1 ve No.2 bağ güçlendirici koruma</span>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>6 aya kadar kalıcı parlaklık ve elektriklenme karşıtı pürüzsüzlük</span>
+          </li>
+        </ul>
+
+        <div>
+          <a href="#randevu" class="btn btn-primary">
+            Siz de Değişiminizi Başlatın
+          </a>
+        </div>
+      </div>
+
+      <!-- Sürgü Bileşeni -->
+      <div>
+        <div class="ba-slider-box" id="ba-box">
+          <!-- Sonrası (Alt Katman) -->
+          <div class="ba-image ba-image-after">
+            <img src="images/after.jpg" alt="Kuaför Sonrası Parlak ve Canlı Saç" />
+            <span class="ba-label ba-label-after">Sonrası ✨</span>
+          </div>
+
+          <!-- Öncesi (Üst Katman, Genişliği JS kontrol eder) -->
+          <div class="ba-image ba-image-before" id="ba-before-layer">
+            <img src="images/before.jpg" alt="Kuaför Öncesi Mat Saç" />
+            <span class="ba-label ba-label-before">Öncesi</span>
+          </div>
+
+          <!-- Sürgü Tutamacı (Handle) -->
+          <div class="ba-handle" id="ba-slider-handle">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="15 18 9 12 15 6"></polyline>
+              <polyline points="9 18 3 12 9 6" style="display:none"></polyline>
+            </svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </div>
+        </div>
+        <p class="ba-hint">👈 Tutamacı parmağınızla veya farenizle sağa-sola kaydırarak farkı görün 👉</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. AKILLI WHATSAPP RANDEVU SİHİRBAZI (Kullanıcının İstediği Özel & Dikkat Çekici Alan) -->
+  <section class="booking-section" id="randevu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Anında Teyit & Kolay İletişim</span>
+        <h2 class="section-title">WhatsApp Randevu Sihirbazı</h2>
+        <p class="section-subtitle">
+          İstediğiniz hizmeti, tercihinize uygun stilisti ve tarihi seçin; mesajınızı saniyeler içinde doğrudan WhatsApp üzerinden salonumuza iletelim.
+        </p>
+      </div>
+
+      <div class="booking-wrapper">
+        <div class="booking-grid">
+          <!-- Sol Kolon: İnteraktif Seçim Formu -->
+          <div class="booking-form-col">
+            <h3>Randevu Detaylarınızı Belirleyin</h3>
+            <p>Formu doldurdukça sağ tarafta WhatsApp'a gönderilecek mesajınız canlı olarak hazırlanır.</p>
+
+            <form id="appointment-form" onsubmit="return false;">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="booking-name">Adınız & Soyadınız *</label>
+                  <input type="text" id="booking-name" class="form-control" placeholder="Örn: Züleyha Yılmaz" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="booking-phone">Telefon Numaranız</label>
+                  <input type="tel" id="booking-phone" class="form-control" placeholder="0 (5XX) XXX XX XX" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="booking-service">Almak İstediğiniz Hizmet *</label>
+                <select id="booking-service" class="form-control" required>
+                  <option value="">Yükleniyor...</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="booking-stylist">Tercih Ettiğiniz Stilist / Uzman</label>
+                <select id="booking-stylist" class="form-control">
+                  <option value="">Fark Etmez / İlk Müsait Uzman</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="booking-date">Tercih Edilen Tarih *</label>
+                  <input type="date" id="booking-date" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="booking-time">Uygun Saat Dilimi</label>
+                  <select id="booking-time" class="form-control">
+                    <option value="14:00">14:00</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="booking-note">Özel İstek / Saçınız Hakkında Not (İsteğe Bağlı)</label>
+                <textarea id="booking-note" class="form-control" rows="2" placeholder="Örn: Saçım daha önce siyah boyandı, ön danışma istiyorum vb."></textarea>
+              </div>
+            </form>
+          </div>
+
+          <!-- Sağ Kolon: Canlı WhatsApp Sohbet Önizlemesi -->
+          <div class="booking-preview-col">
+            <div class="preview-card">
+              <!-- WhatsApp Başlığı -->
+              <div class="preview-header">
+                <div class="preview-avatar">L'A</div>
+                <div class="preview-salon-info">
+                  <span class="preview-salon-name" id="preview-salon-name">L'AURA Hair & Beauty Studio</span>
+                  <span class="preview-salon-status">Çevrimiçi • WhatsApp Randevu Hattı</span>
+                </div>
+              </div>
+
+              <!-- WhatsApp Konuşma Alanı -->
+              <div class="preview-body">
+                <div class="chat-bubble" id="chat-preview-text">
+                  🌸 <strong>Merhaba L'AURA Ekibi,</strong>
+                  Web siteniz üzerinden randevu oluşturmak istiyorum...
+                </div>
+                <div class="chat-time" id="chat-preview-time">
+                  14:15 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+              </div>
+
+              <!-- WhatsApp Gönder Aksiyonu -->
+              <div class="preview-footer">
+                <button type="button" class="btn btn-whatsapp" id="send-whatsapp-btn" style="width: 100%; font-size: 1.05rem;">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/>
+                  </svg>
+                  WhatsApp ile Randevuyu Gönder
+                </button>
+                <div class="security-note">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  <span>Ön ödeme gerekmez. WhatsApp ekibimiz anında teyit eder.</span>
+                </div>
+                <div style="text-align: center; margin-top: 0.85rem;">
+                  <a href="https://wa.me/905551234567" target="_blank" rel="noopener noreferrer" style="font-size: 0.82rem; color: var(--gold-light); text-decoration: underline; font-weight: 500;">
+                    veya formu doldurmadan doğrudan WhatsApp'tan yazın ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Stilistler & Uzman Ekibimiz -->
+  <section class="team-section" id="ekip">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Sanatçılarımız</span>
+        <h2 class="section-title">Usta Saç Tasarım Ekibimiz</h2>
+        <p class="section-subtitle">
+          Uluslararası eğitimli, trendleri belirleyen ve saçınızın sağlığını her şeyin üstünde tutan stilistlerimizle tanışın.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="images/stylist_director.jpg" alt="Züleyha Kara - Saç Tasarım Direktörü" loading="lazy" />
+          </div>
+          <div class="team-info">
+            <h4 class="team-name">Züleyha Kara</h4>
+            <p class="team-title">Kurucu & Saç Tasarım Direktörü</p>
+            <p class="team-specialty">Ombre, Sombre & Kişiye Özel Blonde Mimarisi</p>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="images/stylist_colorist.jpg" alt="Elif Yılmaz - Renklendirme Uzmanı" loading="lazy" />
+          </div>
+          <div class="team-info">
+            <h4 class="team-name">Elif Yılmaz</h4>
+            <p class="team-title">Renklendirme & Balayaj Master</p>
+            <p class="team-specialty">Brushlight, Röfle & Görünmez Mikro Kaynak</p>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="images/stylist_care.jpg" alt="Aslı Demir - Saç Bakım & Botoks Uzmanı" loading="lazy" />
+          </div>
+          <div class="team-info">
+            <h4 class="team-name">Aslı Demir</h4>
+            <p class="team-title">Keratin & Saç Botoksu Uzmanı</p>
+            <p class="team-specialty">Brezilya Fönü, Moleküler Onarım & Saç Spa</p>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="images/stylist_makeup.jpg" alt="Selin Aksoy - Gelin Saçı & Makyaj" loading="lazy" />
+          </div>
+          <div class="team-info">
+            <h4 class="team-name">Selin Aksoy</h4>
+            <p class="team-title">Gelin Başı & Profesyonel Make-Up</p>
+            <p class="team-specialty">Porselen Makyaj, Trend Topuzlar & Duvak Tasarımı</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Fotoğraf Galerisi & Instagram Vitrini -->
+  <section class="gallery-section" id="galeri">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Portfolyo</span>
+        <h2 class="section-title">İlham Veren Dönüşümler</h2>
+        <p class="section-subtitle">
+          Salonumuzda hayat bulan saç kesimleri, büyüleyici sarı tonları ve özel gün gelin tasarımları.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/sombre.jpg" alt="Sarı Sombre Tasarımı" loading="lazy" />
+          <div class="gallery-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+            <span>Büyütmek için tıkla</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/cut.jpg" alt="Modern Bob Saç Kesimi" loading="lazy" />
+          <div class="gallery-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+            <span>Büyütmek için tıkla</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/bridal.jpg" alt="Lüks Gelin Başı" loading="lazy" />
+          <div class="gallery-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+            <span>Büyütmek için tıkla</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/keratin.jpg" alt="Keratin İpeksi Düz Saç" loading="lazy" />
+          <div class="gallery-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+            <span>Büyütmek için tıkla</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/nailart.jpg" alt="Zarif Nail Art Tasarımı" loading="lazy" />
+          <div class="gallery-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+            <span>Büyütmek için tıkla</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/after.jpg" alt="Doğal Balayaj Tasarımı" loading="lazy" />
+          <div class="gallery-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+            <span>Büyütmek için tıkla</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/spa.jpg" alt="Kérastase Saç Bakım Seansı" loading="lazy" />
+          <div class="gallery-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+            <span>Büyütmek için tıkla</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/hero.jpg" alt="Işıltılı Sarı Saç Tasarımı" loading="lazy" />
+          <div class="gallery-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+            <span>Büyütmek için tıkla</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Müşteri Yorumları & Değerlendirmeler -->
+  <section class="reviews-section" id="yorumlar">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Memnuniyet</span>
+        <h2 class="section-title">Misafirlerimizin Deneyimleri</h2>
+        <p class="section-subtitle">
+          L'AURA Studio'yu tercih eden kadınların Google ve Instagram üzerinden paylaştığı samimi geri bildirimler.
+        </p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">
+            ★★★★★
+          </div>
+          <p class="review-text">
+            "Yıllardır saçımı kimseye emanet edemezdim. Sombre için gittim ve inanılmaz bir sonuç aldım! Saçım tek bir tel bile yıpranmadı. Kahve ikramları ve salonun enerjisi harika."
+          </p>
+          <div class="review-author">
+            <img src="images/hero.jpg" alt="Selin Karaca" class="author-avatar" />
+            <div class="author-info">
+              <h5>Selin Karaca</h5>
+              <span>Doğrulanmış Müşteri • Sombre & Bakım</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">
+            ★★★★★
+          </div>
+          <p class="review-text">
+            "Düğün günümde gelin saçım ve makyajım tam hayalimdeki gibi oldu. Akşama kadar tek bir tel bozulmadı, makyajım asla akmadı. WhatsApp üzerinden hızlıca randevumu organize ettiler."
+          </p>
+          <div class="review-author">
+            <img src="images/bridal.jpg" alt="Merve Aydın" class="author-avatar" />
+            <div class="author-info">
+              <h5>Merve Aydın</h5>
+              <span>Doğrulanmış Müşteri • Gelin Paketi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">
+            ★★★★★
+          </div>
+          <p class="review-text">
+            "Brezilya fönü ve keratin botoks yaptırdım. Duştan çıkıp saçımı kurutmam 5 dakika sürüyor artık! Ekibin güler yüzü ve profesyonelliği 10 üzerinden 10."
+          </p>
+          <div class="review-author">
+            <img src="images/keratin.jpg" alt="Burcu Özkan" class="author-avatar" />
+            <div class="author-info">
+              <h5>Burcu Özkan</h5>
+              <span>Doğrulanmış Müşteri • Keratin Botoks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. İletişim, Konum & Çalışma Saatleri -->
+  <section class="contact-section" id="iletisim">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Ziyaret Edin</span>
+        <h2 class="section-title">Salonumuz & İletişim</h2>
+        <p class="section-subtitle">
+          Bağdat Caddesi'nin en nezih noktasında, konforlu ve samimi bir atmosferde sizleri ağırlamaktan mutluluk duyarız.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-cards">
+          <div class="contact-card-item">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="contact-detail">
+              <h4>Adresimiz</h4>
+              <p>Bağdat Caddesi No: 284/A, Kadıköy / İstanbul</p>
+              <p style="margin-top: 4px;">
+                <a href="https://maps.google.com/?q=Ba%C4%9Fdat+Caddesi+Kad%C4%B1k%C3%B6y+%C4%B0stanbul" target="_blank" rel="noopener noreferrer" style="color: var(--gold-light); font-weight: 600; text-decoration: underline;">
+                  Google Haritalar'da Yol Tarifi Al ↗
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-card-item">
+            <div class="contact-icon" style="color: #25D366; background: rgba(37, 211, 102, 0.12); border-color: rgba(37, 211, 102, 0.3);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/>
+              </svg>
+            </div>
+            <div class="contact-detail">
+              <h4>WhatsApp & Telefon Randevu</h4>
+              <p>Hızlı mesajlaşma ve danışma: <a href="https://wa.me/905551234567" target="_blank"><strong>0 (555) 123 45 67</strong></a></p>
+              <p>Sabit Hat: <a href="tel:02123456789">0 (212) 345 67 89</a></p>
+            </div>
+          </div>
+
+          <div class="contact-card-item">
+            <div class="contact-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <div class="contact-detail">
+              <h4>Çalışma Saatleri</h4>
+              <p>Pazartesi - Cumartesi: <strong>09:00 - 19:30</strong></p>
+              <p>Pazar: <strong>10:30 - 18:00</strong> (Özel Randevulu & Gelin)</p>
+              <div class="hours-badge-live">
+                ● Şu An Randevu Kabul Ediliyor
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Haritalar Çerçevesi -->
+        <div class="map-frame-wrapper">
+          <iframe 
+            title="L'AURA Hair Studio Konum Haritası"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12048.868779951717!2d29.0631622!3d40.9679169!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cac7936a2879a7%3A0xe543e3d64cb25287!2zQmHEn2RhdCBDZC4sIEthZMSxa8O2eS_EsHN0YW5idWw!5e0!3m2!1str!2str!4v1700000000000!5m2!1str!2str" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. Alt Bilgi (Footer) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="brand-logo">
+            <span class="brand-title">L'AURA<span>.</span></span>
+            <span class="brand-sub">HAIR & BEAUTY STUDIO</span>
+          </a>
+          <p>
+            Kadınların güzelliğini ve özgüvenini ortaya çıkaran kişiye özel saç tasarımı, modern renklendirme ve lüks bakım seansları.
+          </p>
+          <div class="social-links">
+            <a href="https://instagram.com/laurahairbeauty" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://wa.me/905551234567" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/>
+              </svg>
+            </a>
+            <a href="tel:05551234567" class="social-btn" aria-label="Telefon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hızlı Bağlantılar</h4>
+          <ul class="footer-links">
+            <li><a href="#hakkimizda">Neden L'AURA?</a></li>
+            <li><a href="#hizmetler">Hizmet Kataloğu</a></li>
+            <li><a href="#degisim">Öncesi & Sonrası</a></li>
+            <li><a href="#ekip">Uzman Stilistler</a></li>
+            <li><a href="#galeri">Foto Galeri</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Popüler Hizmetler</h4>
+          <ul class="footer-links">
+            <li><a href="#randevu">Sombre & Ombre</a></li>
+            <li><a href="#randevu">Brezilya Fönü & Keratin</a></li>
+            <li><a href="#randevu">Olaplex Saç Botoksu</a></li>
+            <li><a href="#randevu">Gelin Başı & Make-Up</a></li>
+            <li><a href="#randevu">Mikro Görünmez Kaynak</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>İletişim & Konum</h4>
+          <ul class="footer-links">
+            <li>Bağdat Caddesi No: 284/A Kadıköy, İstanbul</li>
+            <li><a href="tel:05551234567">0 (555) 123 45 67</a></li>
+            <li><a href="mailto:info@laurahairbeauty.com">info@laurahairbeauty.com</a></li>
+            <li>Pzt - Cts: 09:00 - 19:30</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 L'AURA Hair & Beauty Studio. Tüm hakları saklıdır.</p>
+        <p>Tasarım: Modern Kadın Kuaförü & WhatsApp Randevu Sistemi</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 13. Sabit (Floating) Gösterişli WhatsApp Butonu -->
+  <a href="#randevu" class="floating-whatsapp" aria-label="WhatsApp ile Randevu Al">
+    <svg class="wa-icon-svg" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"/>
+    </svg>
+    <span class="wa-text-full">WhatsApp ile Randevu Al</span>
+    <span class="wa-text-short" style="display:none;">Randevu Al</span>
+  </a>
+
+  <!-- 14. Fotoğraf Galerisi Büyütme (Lightbox Modal) -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Kapat">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="Galeri Büyütülmüş Görsel" />
+    </div>
+  </div>
+
+  <!-- JavaScript Dosyaları -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
